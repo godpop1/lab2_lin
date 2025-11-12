@@ -1,0 +1,3 @@
+C:/Users/godpop/Desktop/2task_lin/calculator/CMakeFiles/calculator.dir
+C:/Users/godpop/Desktop/2task_lin/calculator/CMakeFiles/edit_cache.dir
+C:/Users/godpop/Desktop/2task_lin/calculator/CMakeFiles/rebuild_cache.dir
